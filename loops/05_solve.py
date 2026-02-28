@@ -1,0 +1,1 @@
+# Find 1st non repeated character
